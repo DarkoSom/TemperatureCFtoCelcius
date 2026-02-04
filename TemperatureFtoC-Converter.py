@@ -1,7 +1,7 @@
 import time
 import sys
 
-# ----------- utility functions (extra stuff) -------------
+
 def slow_print(text, delay=0.02):
 
     for char in text:
@@ -16,7 +16,7 @@ def line():
     print("-" * 45)
 
 
-# ----------- conversion logic ----------------------------
+
 def celsius_to_fahrenheit(c):
 
     f = (c * 9 / 5) + 32
@@ -29,7 +29,7 @@ def fahrenheit_to_celsius(f):
     return c
 
 
-# ----------- input handling ------------------------------
+
 def get_temperature_value():
 
     while True:
@@ -53,14 +53,13 @@ def get_temperature_type():
             print("❌ Please type only C or F.")
 
 
-# ----------- main program -------------------------------
+
 def main():
-    # Intro
     line()
     slow_print("🌡️  Welcome to the Temperature Converter")
     line()
 
-    # Extra explanation (not really needed)
+    
     print("This program can convert:")
     print("  - Celsius to Fahrenheit")
     print("  - Fahrenheit to Celsius")
